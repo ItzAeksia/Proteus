@@ -2,6 +2,10 @@
 
 Makes files fit where you're sending them. No ads, no accounts, no internet access.
 
+| Start | Pick a size | Look |
+| --- | --- | --- |
+| ![First screen](docs/start.png) | ![Choosing a size, with what will change](docs/size.png) | ![Look page](docs/look.png) |
+
 There will be two versions, from the same code:
 
 - **Proteus Lite** shrinks things to a size you pick. It uses your phone's own video chip, so the app stays small.

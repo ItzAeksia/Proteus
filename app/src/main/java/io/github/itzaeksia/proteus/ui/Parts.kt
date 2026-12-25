@@ -15,10 +15,12 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -26,11 +28,13 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
@@ -139,12 +143,16 @@ fun Modifier.says(text: String): Modifier = semantics(mergeDescendants = true) {
 @Composable
 fun Ask(title: String, about: String, yes: String, no: String, onNo: () -> Unit, danger: Boolean = false, onDismiss: () -> Unit = onNo, onYes: () -> Unit) {
     val shades = LocalShades.current
+    // A pop-up starts again from the phone's own text size, so the one chosen in Look has to be carried in.
+    val density = LocalDensity.current
+    @Composable
+    fun Sized(content: @Composable () -> Unit) = CompositionLocalProvider(LocalDensity provides density, content = content)
     AlertDialog(
         onDismissRequest = onDismiss,
-        confirmButton = { TextButton(onClick = onYes) { Text(yes, color = if (danger) shades.bad else shades.main, style = MaterialTheme.typography.labelLarge) } },
-        dismissButton = { TextButton(onClick = onNo) { Text(no, color = shades.text, style = MaterialTheme.typography.labelLarge) } },
-        title = { Text(title, style = MaterialTheme.typography.headlineSmall) },
-        text = { Text(about, style = MaterialTheme.typography.bodyLarge) },
+        confirmButton = { Sized { TextButton(onClick = onYes) { Text(yes, color = if (danger) shades.bad else shades.main, style = MaterialTheme.typography.labelLarge) } } },
+        dismissButton = { Sized { TextButton(onClick = onNo) { Text(no, color = shades.text, style = MaterialTheme.typography.labelLarge) } } },
+        title = { Sized { Text(title, style = MaterialTheme.typography.headlineSmall) } },
+        text = { Sized { Text(about, Modifier.verticalScroll(rememberScrollState()), style = MaterialTheme.typography.bodyLarge) } },
         containerColor = shades.surface,
         titleContentColor = shades.text,
         textContentColor = shades.muted,

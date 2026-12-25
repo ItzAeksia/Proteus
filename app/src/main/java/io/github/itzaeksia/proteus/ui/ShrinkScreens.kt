@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -154,7 +155,9 @@ fun ReadyScreen(chosen: Chosen, onBack: () -> Unit, onShrink: (Plan) -> Unit) {
             verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
             if (chosen.picture != null) {
-                Box(Modifier.fillMaxWidth().height(210.dp).clip(CardShape).background(shades.surface)) {
+                // A wide video fills the row. A tall one would fill the screen, so it's held to a height.
+                val shape = if (video.width > video.height) Modifier.aspectRatio(video.width.toFloat() / video.height) else Modifier.height(260.dp)
+                Box(Modifier.fillMaxWidth().then(shape).clip(CardShape).background(shades.surface)) {
                     Image(chosen.picture.asImageBitmap(), contentDescription = null, Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
                 }
             }

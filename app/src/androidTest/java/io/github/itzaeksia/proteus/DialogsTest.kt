@@ -2,6 +2,9 @@ package io.github.itzaeksia.proteus
 
 import android.graphics.Bitmap
 import android.net.Uri
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.captureToImage
@@ -17,6 +20,7 @@ import io.github.itzaeksia.proteus.model.Plan
 import io.github.itzaeksia.proteus.model.Video
 import io.github.itzaeksia.proteus.theme.Palette
 import io.github.itzaeksia.proteus.theme.ProteusTheme
+import io.github.itzaeksia.proteus.ui.Ask
 import io.github.itzaeksia.proteus.ui.ReadyScreen
 import io.github.itzaeksia.proteus.video.Chosen
 import org.junit.Assert.assertTrue
@@ -55,4 +59,15 @@ class DialogsTest {
 
     @Test
     fun theWarningInLargeText() = warn("warning-large", Settings(textScale = 1.6f))
+
+    @Test
+    fun popUpsFollowTheTextSize() {
+        var settings by mutableStateOf(Settings())
+        compose.setContent { ProteusTheme(settings, Palette.NIGHT) { Ask("Title", "About", "Yes", "No", {}) {} } }
+        val before = compose.onNodeWithText("Title").fetchSemanticsNode().size.height
+        settings = Settings(textScale = 1.6f)
+        compose.waitForIdle()
+        val after = compose.onNodeWithText("Title").fetchSemanticsNode().size.height
+        assertTrue("$before to $after", after > before * 1.4)
+    }
 }
