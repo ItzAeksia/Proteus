@@ -68,6 +68,7 @@ class DialogsTest {
         settings = Settings(textScale = 1.6f)
         compose.waitForIdle()
         val after = compose.onNodeWithText("Title").fetchSemanticsNode().size.height
-        assertTrue("$before to $after", after > before * 1.4)
+        // Newer Android makes large text grow less than small text, so a heading doesn't reach the full 1.6.
+        assertTrue("$before to $after", after > before * 1.2)
     }
 }
