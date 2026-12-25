@@ -1,0 +1,5 @@
+V2 Signer: certificate DN: CN=ItzAeksia, O=Proteus
+V2 Signer: certificate SHA-256 digest: 59cfa3ca0c34f89a9c242216cf4520052856bbe48bdac367ac6f21e13b599d1d
+V2 Signer: certificate SHA-1 digest: 6b1c39669edc08041191d059413255f26cd18b19
+V2 Signer: certificate MD5 digest: e5b302979c0972c57e4864a1fb01cafd
+-rw-r--r-- 1 runner runner 2032838 Dec 25 08:43 Proteus-Lite-0.1.0.apk

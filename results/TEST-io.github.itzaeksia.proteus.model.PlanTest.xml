@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.itzaeksia.proteus.model.PlanTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-25T08:36:58.776Z" hostname="runnervmee2he" time="0.114">
+  <properties/>
+  <testcase name="sound that's already small is kept as it is" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.043"/>
+  <testcase name="slow motion and 8K come down to what a phone can write" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.001"/>
+  <testcase name="every plan lands under its target but not far under" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.064"/>
+  <testcase name="a small target lowers the resolution, and says what would keep it" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.001"/>
+  <testcase name="a tiny picture is never made bigger" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.0"/>
+  <testcase name="a roomy target changes nothing about the picture" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.0"/>
+  <testcase name="nothing is promised that isn't smaller than the original" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.0"/>
+  <testcase name="an impossible target gives the smallest that works" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.001"/>
+  <testcase name="a file that already fits is left alone" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.0"/>
+  <testcase name="frames go before pixels" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.0"/>
+  <testcase name="a try that came out too big gets a lower rate" classname="io.github.itzaeksia.proteus.model.PlanTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

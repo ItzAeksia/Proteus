@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.itzaeksia.proteus.ui.ScreensTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-25T08:37:01.506Z" hostname="runnervmee2he" time="7.829">
+  <properties/>
+  <testcase name="stopping is asked about first" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="5.36"/>
+  <testcase name="a failure says why and offers a way on" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.184"/>
+  <testcase name="large text, choosing a size" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.417"/>
+  <testcase name="the end shows what was saved" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.181"/>
+  <testcase name="lowering the quality is warned about first" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.277"/>
+  <testcase name="older phones are asked where to save" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.115"/>
+  <testcase name="large text, the end" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.152"/>
+  <testcase name="settings and look" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.417"/>
+  <testcase name="the first screen has one thing to do" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.137"/>
+  <testcase name="a size can be typed, and a hopeless one is explained" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.432"/>
+  <testcase name="a size that keeps the picture starts straight away" classname="io.github.itzaeksia.proteus.ui.ScreensTest" time="0.155"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[[Robolectric] WARN: Android SDK 36 requires Java 21 (have Java 17). Tests won't be run on SDK 36 unless explicitly requested.
+]]></system-err>
+</testsuite>

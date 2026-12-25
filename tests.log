@@ -1,0 +1,44 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preLiteDebugBuild UP-TO-DATE
+> Task :app:generateLiteDebugBuildConfig FROM-CACHE
+> Task :app:checkLiteDebugAarMetadata
+> Task :app:processLiteDebugNavigationResources FROM-CACHE
+> Task :app:compileLiteDebugNavigationResources FROM-CACHE
+> Task :app:generateLiteDebugResValues FROM-CACHE
+> Task :app:mapLiteDebugSourceSetPaths
+> Task :app:generateLiteDebugResources FROM-CACHE
+> Task :app:mergeLiteDebugResources FROM-CACHE
+> Task :app:packageLiteDebugResources FROM-CACHE
+> Task :app:parseLiteDebugLocalResources FROM-CACHE
+> Task :app:createLiteDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksLiteDebug FROM-CACHE
+> Task :app:processLiteDebugMainManifest FROM-CACHE
+> Task :app:processLiteDebugManifest FROM-CACHE
+> Task :app:processLiteDebugManifestForPackage FROM-CACHE
+> Task :app:processLiteDebugResources FROM-CACHE
+> Task :app:compileLiteDebugKotlin FROM-CACHE
+> Task :app:javaPreCompileLiteDebug FROM-CACHE
+> Task :app:compileLiteDebugJavaWithJavac FROM-CACHE
+> Task :app:preLiteDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileLiteDebugUnitTest FROM-CACHE
+> Task :app:bundleLiteDebugClassesToCompileJar
+> Task :app:bundleLiteDebugClassesToRuntimeJar
+> Task :app:mergeLiteDebugShaders
+> Task :app:compileLiteDebugUnitTestKotlin FROM-CACHE
+> Task :app:compileLiteDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:compileLiteDebugShaders NO-SOURCE
+> Task :app:generateLiteDebugAssets UP-TO-DATE
+> Task :app:mergeLiteDebugAssets
+> Task :app:packageLiteDebugUnitTestForUnitTest
+> Task :app:processLiteDebugUnitTestManifest
+> Task :app:generateLiteDebugUnitTestConfig
+> Task :app:processLiteDebugJavaRes
+> Task :app:processLiteDebugUnitTestJavaRes
+> Task :app:testLiteDebugUnitTest FROM-CACHE
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798188155507.json
+
+BUILD SUCCESSFUL in 16s
+31 actionable tasks: 12 executed, 19 from cache

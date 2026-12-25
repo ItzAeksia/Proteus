@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="io.github.itzaeksia.proteus.DialogsTest" tests="11" failures="0" errors="0" skipped="0" time="53.48" timestamp="2026-12-25T08:45:34" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="lite" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="theWarning" classname="io.github.itzaeksia.proteus.DialogsTest" time="2.009" />
+  <testcase name="theWarningInLargeText" classname="io.github.itzaeksia.proteus.DialogsTest" time="1.014" />
+  <testcase name="popUpsFollowTheTextSize" classname="io.github.itzaeksia.proteus.DialogsTest" time="1.184" />
+  <testcase name="aRoomyTargetFitsAndKeepsThePicture" classname="io.github.itzaeksia.proteus.ShrinkTest" time="13.218" />
+  <testcase name="stoppingHalfwayLeavesNothingBehind" classname="io.github.itzaeksia.proteus.ShrinkTest" time="0.38" />
+  <testcase name="whereItWasFilmedIsRemoved" classname="io.github.itzaeksia.proteus.ShrinkTest" time="12.088" />
+  <testcase name="readsWhatMatters" classname="io.github.itzaeksia.proteus.ShrinkTest" time="0.13" />
+  <testcase name="aSmallTargetFitsByLoweringThePicture" classname="io.github.itzaeksia.proteus.ShrinkTest" time="10.557" />
+  <testcase name="aFileThatIsNotAVideoIsExplained" classname="io.github.itzaeksia.proteus.ShrinkTest" time="0.03" />
+  <testcase name="theCopyLandsInTheGallery" classname="io.github.itzaeksia.proteus.ShrinkTest" time="11.719" />
+  <testcase name="aCopyStoppedAtTheLastMomentIsTakenBack" classname="io.github.itzaeksia.proteus.ShrinkTest" time="0.03" />
+</testsuite>

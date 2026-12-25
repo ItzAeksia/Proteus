@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.github.itzaeksia.proteus.model.SizesTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-25T08:36:58.892Z" hostname="runnervmee2he" time="0.012">
+  <properties/>
+  <testcase name="typed sizes" classname="io.github.itzaeksia.proteus.model.SizesTest" time="0.004"/>
+  <testcase name="time left waits until there's enough to go on" classname="io.github.itzaeksia.proteus.model.SizesTest" time="0.003"/>
+  <testcase name="sizes never read bigger than they are" classname="io.github.itzaeksia.proteus.model.SizesTest" time="0.004"/>
+  <testcase name="lengths and resolutions" classname="io.github.itzaeksia.proteus.model.SizesTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
